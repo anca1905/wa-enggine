@@ -20,12 +20,12 @@ const server = http.createServer(app);
 const io = new Server(server, { cors: { origin: "*" } });
 
 // KONEKSI DATABASE (Sesuaikan password/db kamu)
-// const dbConfig = {
-//     host: 'localhost',
-//     user: 'root',
-//     password: '',
-//     database: 'db_skillance_gateway' 
-// };
+const dbConfig = {
+    host: 'localhost',
+    user: 'root',
+    password: '',
+    database: 'db_skillance_gateway' 
+};
 
 const sessions = {};
 
